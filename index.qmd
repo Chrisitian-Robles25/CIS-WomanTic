@@ -14,20 +14,85 @@ header-includes: |
     #title-block-header .quarto-title-banner {
       margin-block-end: 0;
     }
+
+    #title-block-header .quarto-title,
+    #quarto-content > main {
+      grid-column: screen-start-inset / screen-end-inset;
+      width: 100%;
+      max-width: 90rem;
+      margin-inline: auto;
+    }
+
+    .project-intro {
+      background: linear-gradient(135deg, #e5f3fb, #f6fbfe 55%, #edf5fb);
+      border-top: 4px solid #004c7b;
+    }
+
+    .project-kicker,
+    .team-icon {
+      background: #e0eff8;
+      color: #004c7b;
+    }
+
+    .project-intro h2 {
+      color: #003554;
+      font-size: clamp(1.65rem, 3vw, 2.4rem);
+      text-wrap: balance;
+    }
+
+    .project-intro .lead {
+      font-size: 1.125rem;
+      text-wrap: balance;
+    }
+
+    .project-intro p {
+      margin-bottom: 0;
+    }
+
+    .team-card h3 {
+      display: flex;
+      align-items: center;
+      gap: .625rem;
+      margin: 0 0 1rem;
+      font-size: 1rem;
+      font-weight: 700;
+    }
+
+    .team-card p,
+    .team-card ul {
+      margin-bottom: 0;
+    }
+
+    .team-card ul {
+      padding-inline-start: 0;
+      list-style: none;
+    }
+
+    .team-card li + li {
+      border-top: 1px solid var(--bs-border-color);
+      margin-top: .5rem;
+      padding-top: .5rem;
+    }
+
+    .resource-grid .card-body > section {
+      display: flex;
+      flex: 1;
+      flex-direction: column;
+    }
   </style>
 ---
 
-::: {.container .pt-2 .pb-4}
+::: {.pt-2 .pb-4}
 
-::: {.bg-light .rounded-3 .p-4 .mb-4 .text-center}
+::: {.project-intro .rounded-3 .shadow-sm .px-3 .px-md-4 .py-3 .py-md-4 .mb-3 .text-center}
 
-::: {.text-primary .fw-semibold .small .mb-2}
+::: {.project-kicker .d-inline-block .rounded-3 .px-2 .py-1 .fw-semibold .small .mb-2}
 PROYECTO DE VINCULACIÓN CON LA SOCIEDAD
 :::
 
-## Tecnologías emergentes que abren camino {.border-0 .mt-2 .mb-1}
+## Tecnologías emergentes que abren camino {.border-0 .fw-bold .mt-0 .mb-2}
 
-::: {.lead .mt-0 .mb-0}
+::: {.lead}
 Impulsando la participación de adolescentes mujeres de los colegios de la ciudad de Loja en trayectorias formativas TIC
 :::
 
@@ -39,10 +104,10 @@ Impulsando la participación de adolescentes mujeres de los colegios de la ciuda
 
 ::: {.g-col-12 .g-col-md-5}
 
-::: {.card .h-100 .bg-light .border-0}
+::: {.card .team-card .h-100 .rounded-3 .shadow-sm}
 ::: {.card-body .p-4}
 
-**RESPONSABLE**
+### <i class="bi bi-person-badge team-icon rounded-3 p-2" aria-hidden="true"></i> Responsable
 
 Lissette Geoconda López Faicán
 
@@ -52,16 +117,14 @@ Lissette Geoconda López Faicán
 
 ::: {.g-col-12 .g-col-md-7}
 
-::: {.card .h-100 .bg-light .border-0}
+::: {.card .team-card .h-100 .rounded-3 .shadow-sm}
 ::: {.card-body .p-4}
 
-**DOCENTES INTEGRANTES**
+### <i class="bi bi-people team-icon rounded-3 p-2" aria-hidden="true"></i> Docentes integrantes
 
-Valeria del Rosario Herrera Salazar
-
-Genoveva Jackelinne Suing Albito
-
-Ángel Klever Orellana Malla
+- Valeria del Rosario Herrera Salazar
+- Genoveva Jackelinne Suing Albito
+- Ángel Klever Orellana Malla
 
 :::
 :::
@@ -75,9 +138,9 @@ Explora las guías y aprende a desarrollar soluciones con tecnologías emergente
 
 
 
-::: {.grid}
+::: {.grid .resource-grid}
 
-::: {.g-col-12 .g-col-md-6}
+::: {.g-col-12 .g-col-md-4}
 
 ::: {.card .h-100 .shadow-sm}
 
@@ -105,17 +168,17 @@ Desarrollar soluciones prácticas mediante el entrenamiento, prueba e integraci�
 
 :::
 
-::: {.mt-auto .pt-3}
+::: {.mt-auto .pt-3 .text-muted}
 
-[Explorar guía →](recursos/clasificador-imagenes/index.qmd){.stretched-link .fw-semibold}
-
-:::
+**Explorar guía →**
 
 :::
+
+:::
 :::
 :::
 
-::: {.g-col-12 .g-col-md-6}
+::: {.g-col-12 .g-col-md-4}
 
 ::: {.card .h-100 .shadow-sm}
 
@@ -145,7 +208,7 @@ Desarrollar soluciones prácticas mediante el entrenamiento, prueba e integraci�
 
 ::: {.mt-auto .pt-3 .text-muted}
 
-[Explorar guía →](recursos/clasificador-sonidos/index.qmd){.stretched-link .fw-semibold}
+**Explorar guía →**
 
 :::
 
@@ -153,7 +216,121 @@ Desarrollar soluciones prácticas mediante el entrenamiento, prueba e integraci�
 :::
 :::
 
-::: {.g-col-12 .g-col-md-6}
+::: {.g-col-12 .g-col-md-4}
+
+::: {.card .h-100 .shadow-sm}
+
+::: {.card-body .p-4 .d-flex .flex-column}
+
+::: {.d-flex .align-items-center .gap-3 .mb-3}
+
+::: {.rounded-3 .p-2}
+
+<i class="bi bi-images fs-4 text-primary"></i>
+
+:::
+
+::: {.text-primary .fw-semibold .small}
+INTELIGENCIA ARTIFICIAL
+:::
+
+:::
+
+### Recomendación de imágenes {.mt-0 .mb-3}
+
+::: {style="text-align: justify;"}
+
+Desarrollar soluciones prácticas mediante recomendación de imágenes a partir de una imagen de referencia.
+
+:::
+
+::: {.mt-auto .pt-3 .text-muted}
+
+**Explorar guía →**
+
+:::
+
+:::
+:::
+:::
+
+::: {.g-col-12 .g-col-md-4}
+
+::: {.card .h-100 .shadow-sm}
+
+::: {.card-body .p-4 .d-flex .flex-column}
+
+::: {.d-flex .align-items-center .gap-3 .mb-3}
+
+::: {.rounded-3 .p-2}
+
+<i class="bi bi-window fs-4 text-primary"></i>
+
+:::
+
+::: {.text-primary .fw-semibold .small}
+DESARROLLO DE SOFTWARE ASISTIDO POR IA
+:::
+
+:::
+
+### Prototipo web {.mt-0 .mb-3}
+
+::: {style="text-align: justify;"}
+
+Desarrollar soluciones de software mediante el prototipado de aplicaciones web con apoyo de modelos de lenguaje de gran escala (LLM).
+
+:::
+
+::: {.mt-auto .pt-3 .text-muted}
+
+**Explorar guía →**
+
+:::
+
+:::
+:::
+:::
+
+::: {.g-col-12 .g-col-md-4}
+
+::: {.card .h-100 .shadow-sm}
+
+::: {.card-body .p-4 .d-flex .flex-column}
+
+::: {.d-flex .align-items-center .gap-3 .mb-3}
+
+::: {.rounded-3 .p-2}
+
+<i class="bi bi-phone fs-4 text-primary"></i>
+
+:::
+
+::: {.text-primary .fw-semibold .small}
+DESARROLLO DE SOFTWARE ASISTIDO POR IA
+:::
+
+:::
+
+### Prototipo móvil {.mt-0 .mb-3}
+
+::: {style="text-align: justify;"}
+
+Desarrollar soluciones de software mediante el prototipado de aplicaciones móviles con apoyo de modelos de lenguaje de gran escala (LLM).
+
+:::
+
+::: {.mt-auto .pt-3 .text-muted}
+
+**Explorar guía →**
+
+:::
+
+:::
+:::
+:::
+
+::: {.g-col-12 .g-col-md-4}
 
 ::: {.card .h-100 .shadow-sm}
 
@@ -173,18 +350,55 @@ DESARROLLO DE SOFTWARE ASISTIDO POR IA
 
 :::
 
-### Prototipo de Juego Serio {.mt-0 .mb-3}
+### Prototipo de juego serio {.mt-0 .mb-3}
 
 ::: {style="text-align: justify;"}
 
-Desarrollar soluciones prácticas mediante el prototipado de juegos serios con apoyo de modelos de lenguaje de gran escala (LLM).
+Desarrollar soluciones de software mediante el prototipado de juegos serios con apoyo de modelos de lenguaje de gran escala (LLM).
 
 :::
 
 ::: {.mt-auto .pt-3 .text-muted}
 
-[Explorar guía →](recursos/prototipadoIA-juegoserio/index.qmd){.stretched-link .fw-semibold}
+**Explorar guía →**
 
+:::
+
+:::
+:::
+:::
+
+::: {.g-col-12 .g-col-md-4}
+
+::: {.card .h-100 .shadow-sm}
+
+::: {.card-body .p-4 .d-flex .flex-column}
+
+::: {.d-flex .align-items-center .gap-3 .mb-3}
+
+::: {.rounded-3 .p-2}
+
+<i class="bi bi-badge-ar fs-4 text-primary"></i>
+
+:::
+
+::: {.text-primary .fw-semibold .small}
+TECNOLOGÍAS INMERSIVAS
+:::
+
+:::
+
+### Realidad aumentada {.mt-0 .mb-3}
+
+::: {style="text-align: justify;"}
+
+Desarrollar experiencias interactivas que integren elementos digitales en el entorno físico mediante realidad aumentada.
+
+:::
+
+::: {.mt-auto .pt-3 .text-muted}
+
+**Explorar guía →**
 
 :::
 

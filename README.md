@@ -48,10 +48,10 @@ quarto preview
 
 Para regenerar solo los archivos HTML antes de abrir la vista previa, ejecuta `quarto preview --render html`.
 
-Para generar todos los formatos configurados, incluidos los PDF de las guías, ejecuta:
+Para generar todos los formatos configurados, incluido el PDF, ejecuta:
 
 ```bash
 quarto preview --render all
 ```
 
-Quarto muestra el sitio en HTML en el navegador. Los archivos generados se guardan en `doc/`. Cada guía configurada para PDF lo genera junto a su archivo HTML.
+Quarto muestra el sitio en HTML en el navegador. Los archivos generados se guardan en `doc/`.

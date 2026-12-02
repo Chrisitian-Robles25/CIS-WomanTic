@@ -79,6 +79,71 @@ background: #004C7B;
   #title-block-header .quarto-title-banner {
     margin-block-end: 0;
   }
+
+  #title-block-header .quarto-title,
+  #quarto-content > main {
+    grid-column: screen-start-inset / screen-end-inset;
+    width: 100%;
+    max-width: 90rem;
+    margin-inline: auto;
+  }
+
+  .project-intro {
+    background: linear-gradient(135deg, #e5f3fb, #f6fbfe 55%, #edf5fb);
+    border-top: 4px solid #004c7b;
+  }
+
+  .project-kicker,
+  .team-icon {
+    background: #e0eff8;
+    color: #004c7b;
+  }
+
+  .project-intro h2 {
+    color: #003554;
+    font-size: clamp(1.65rem, 3vw, 2.4rem);
+    text-wrap: balance;
+  }
+
+  .project-intro .lead {
+    font-size: 1.125rem;
+    text-wrap: balance;
+  }
+
+  .project-intro p {
+    margin-bottom: 0;
+  }
+
+  .team-card h3 {
+    display: flex;
+    align-items: center;
+    gap: .625rem;
+    margin: 0 0 1rem;
+    font-size: 1rem;
+    font-weight: 700;
+  }
+
+  .team-card p,
+  .team-card ul {
+    margin-bottom: 0;
+  }
+
+  .team-card ul {
+    padding-inline-start: 0;
+    list-style: none;
+  }
+
+  .team-card li + li {
+    border-top: 1px solid var(--bs-border-color);
+    margin-top: .5rem;
+    padding-top: .5rem;
+  }
+
+  .resource-grid .card-body > section {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+  }
 </style>
 
 
@@ -116,14 +181,14 @@ background: #004C7B;
 
 
 
-<div class="container pt-2 pb-4">
-<div class="bg-light rounded-3 p-4 mb-4 text-center">
-<div class="text-primary fw-semibold small mb-2">
+<div class="pt-2 pb-4">
+<div class="project-intro rounded-3 shadow-sm px-3 px-md-4 py-3 py-md-4 mb-3 text-center">
+<div class="project-kicker d-inline-block rounded-3 px-2 py-1 fw-semibold small mb-2">
 <p>PROYECTO DE VINCULACIÓN CON LA SOCIEDAD</p>
 </div>
-<section id="tecnologías-emergentes-que-abren-camino" class="level2 border-0 mt-2 mb-1">
-<h2 class="border-0 mt-2 mb-1 anchored" data-anchor-id="tecnologías-emergentes-que-abren-camino">Tecnologías emergentes que abren camino</h2>
-<div class="lead mt-0 mb-0">
+<section id="tecnologías-emergentes-que-abren-camino" class="level2 border-0 fw-bold mt-0 mb-2">
+<h2 class="border-0 fw-bold mt-0 mb-2 anchored" data-anchor-id="tecnologías-emergentes-que-abren-camino">Tecnologías emergentes que abren camino</h2>
+<div class="lead">
 <p>Impulsando la participación de adolescentes mujeres de los colegios de la ciudad de Loja en trayectorias formativas TIC</p>
 </div>
 </section>
@@ -132,21 +197,23 @@ background: #004C7B;
 <h2 class="anchored" data-anchor-id="equipo-del-proyecto">Equipo del proyecto</h2>
 <div class="grid">
 <div class="g-col-12 g-col-md-5">
-<div class="card h-100 bg-light border-0">
-<div class="card-body p-4">
-<p><strong>RESPONSABLE</strong></p>
+<div class="card team-card h-100 rounded-3 shadow-sm">
+<section id="responsable" class="level3 card-body p-4">
+<h3 class="anchored" data-anchor-id="responsable"><i class="bi bi-person-badge team-icon rounded-3 p-2" aria-hidden="true"></i> Responsable</h3>
 <p>Lissette Geoconda López Faicán</p>
-</div>
+</section>
 </div>
 </div>
 <div class="g-col-12 g-col-md-7">
-<div class="card h-100 bg-light border-0">
-<div class="card-body p-4">
-<p><strong>DOCENTES INTEGRANTES</strong></p>
-<p>Valeria del Rosario Herrera Salazar</p>
-<p>Genoveva Jackelinne Suing Albito</p>
-<p>Ángel Klever Orellana Malla</p>
-</div>
+<div class="card team-card h-100 rounded-3 shadow-sm">
+<section id="docentes-integrantes" class="level3 card-body p-4">
+<h3 class="anchored" data-anchor-id="docentes-integrantes"><i class="bi bi-people team-icon rounded-3 p-2" aria-hidden="true"></i> Docentes integrantes</h3>
+<ul>
+<li>Valeria del Rosario Herrera Salazar</li>
+<li>Genoveva Jackelinne Suing Albito</li>
+<li>Ángel Klever Orellana Malla</li>
+</ul>
+</section>
 </div>
 </div>
 </div>
@@ -154,8 +221,8 @@ background: #004C7B;
 <section id="recursos-didácticos" class="level2">
 <h2 class="anchored" data-anchor-id="recursos-didácticos">Recursos didácticos</h2>
 <p>Explora las guías y aprende a desarrollar soluciones con tecnologías emergentes.</p>
-<div class="grid">
-<div class="g-col-12 g-col-md-6">
+<div class="grid resource-grid">
+<div class="g-col-12 g-col-md-4">
 <div class="card h-100 shadow-sm">
 <div class="card-body p-4 d-flex flex-column">
 <div class="d-flex align-items-center gap-3 mb-3">
@@ -171,14 +238,14 @@ background: #004C7B;
 <div style="text-align: justify;">
 <p>Desarrollar soluciones prácticas mediante el entrenamiento, prueba e integración de modelos de clasificación de imágenes.</p>
 </div>
-<div class="mt-auto pt-3">
-<p><a href="./recursos/clasificador-imagenes/index.html" class="stretched-link fw-semibold">Explorar guía →</a></p>
+<div class="mt-auto pt-3 text-muted">
+<p><strong>Explorar guía →</strong></p>
 </div>
 </section>
 </div>
 </div>
 </div>
-<div class="g-col-12 g-col-md-6">
+<div class="g-col-12 g-col-md-4">
 <div class="card h-100 shadow-sm">
 <div class="card-body p-4 d-flex flex-column">
 <div class="d-flex align-items-center gap-3 mb-3">
@@ -195,13 +262,82 @@ background: #004C7B;
 <p>Desarrollar soluciones prácticas mediante el entrenamiento, prueba e integración de modelos de clasificación de sonidos.</p>
 </div>
 <div class="mt-auto pt-3 text-muted">
-<p><a href="./recursos/clasificador-sonidos/index.html" class="stretched-link fw-semibold">Explorar guía →</a></p>
+<p><strong>Explorar guía →</strong></p>
 </div>
 </section>
 </div>
 </div>
 </div>
-<div class="g-col-12 g-col-md-6">
+<div class="g-col-12 g-col-md-4">
+<div class="card h-100 shadow-sm">
+<div class="card-body p-4 d-flex flex-column">
+<div class="d-flex align-items-center gap-3 mb-3">
+<div class="rounded-3 p-2">
+<p><i class="bi bi-images fs-4 text-primary"></i></p>
+</div>
+<div class="text-primary fw-semibold small">
+<p>INTELIGENCIA ARTIFICIAL</p>
+</div>
+</div>
+<section id="recomendación-de-imágenes" class="level3 mt-0 mb-3">
+<h3 class="mt-0 mb-3 anchored" data-anchor-id="recomendación-de-imágenes">Recomendación de imágenes</h3>
+<div style="text-align: justify;">
+<p>Desarrollar soluciones prácticas mediante recomendación de imágenes a partir de una imagen de referencia.</p>
+</div>
+<div class="mt-auto pt-3 text-muted">
+<p><strong>Explorar guía →</strong></p>
+</div>
+</section>
+</div>
+</div>
+</div>
+<div class="g-col-12 g-col-md-4">
+<div class="card h-100 shadow-sm">
+<div class="card-body p-4 d-flex flex-column">
+<div class="d-flex align-items-center gap-3 mb-3">
+<div class="rounded-3 p-2">
+<p><i class="bi bi-window fs-4 text-primary"></i></p>
+</div>
+<div class="text-primary fw-semibold small">
+<p>DESARROLLO DE SOFTWARE ASISTIDO POR IA</p>
+</div>
+</div>
+<section id="prototipo-web" class="level3 mt-0 mb-3">
+<h3 class="mt-0 mb-3 anchored" data-anchor-id="prototipo-web">Prototipo web</h3>
+<div style="text-align: justify;">
+<p>Desarrollar soluciones de software mediante el prototipado de aplicaciones web con apoyo de modelos de lenguaje de gran escala (LLM).</p>
+</div>
+<div class="mt-auto pt-3 text-muted">
+<p><strong>Explorar guía →</strong></p>
+</div>
+</section>
+</div>
+</div>
+</div>
+<div class="g-col-12 g-col-md-4">
+<div class="card h-100 shadow-sm">
+<div class="card-body p-4 d-flex flex-column">
+<div class="d-flex align-items-center gap-3 mb-3">
+<div class="rounded-3 p-2">
+<p><i class="bi bi-phone fs-4 text-primary"></i></p>
+</div>
+<div class="text-primary fw-semibold small">
+<p>DESARROLLO DE SOFTWARE ASISTIDO POR IA</p>
+</div>
+</div>
+<section id="prototipo-móvil" class="level3 mt-0 mb-3">
+<h3 class="mt-0 mb-3 anchored" data-anchor-id="prototipo-móvil">Prototipo móvil</h3>
+<div style="text-align: justify;">
+<p>Desarrollar soluciones de software mediante el prototipado de aplicaciones móviles con apoyo de modelos de lenguaje de gran escala (LLM).</p>
+</div>
+<div class="mt-auto pt-3 text-muted">
+<p><strong>Explorar guía →</strong></p>
+</div>
+</section>
+</div>
+</div>
+</div>
+<div class="g-col-12 g-col-md-4">
 <div class="card h-100 shadow-sm">
 <div class="card-body p-4 d-flex flex-column">
 <div class="d-flex align-items-center gap-3 mb-3">
@@ -213,12 +349,35 @@ background: #004C7B;
 </div>
 </div>
 <section id="prototipo-de-juego-serio" class="level3 mt-0 mb-3">
-<h3 class="mt-0 mb-3 anchored" data-anchor-id="prototipo-de-juego-serio">Prototipo de Juego Serio</h3>
+<h3 class="mt-0 mb-3 anchored" data-anchor-id="prototipo-de-juego-serio">Prototipo de juego serio</h3>
 <div style="text-align: justify;">
-<p>Desarrollar soluciones prácticas mediante el prototipado de juegos serios con apoyo de modelos de lenguaje de gran escala (LLM).</p>
+<p>Desarrollar soluciones de software mediante el prototipado de juegos serios con apoyo de modelos de lenguaje de gran escala (LLM).</p>
 </div>
 <div class="mt-auto pt-3 text-muted">
-<p><a href="./recursos/prototipadoIA-juegoserio/index.html" class="stretched-link fw-semibold">Explorar guía →</a></p>
+<p><strong>Explorar guía →</strong></p>
+</div>
+</section>
+</div>
+</div>
+</div>
+<div class="g-col-12 g-col-md-4">
+<div class="card h-100 shadow-sm">
+<div class="card-body p-4 d-flex flex-column">
+<div class="d-flex align-items-center gap-3 mb-3">
+<div class="rounded-3 p-2">
+<p><i class="bi bi-badge-ar fs-4 text-primary"></i></p>
+</div>
+<div class="text-primary fw-semibold small">
+<p>TECNOLOGÍAS INMERSIVAS</p>
+</div>
+</div>
+<section id="realidad-aumentada" class="level3 mt-0 mb-3">
+<h3 class="mt-0 mb-3 anchored" data-anchor-id="realidad-aumentada">Realidad aumentada</h3>
+<div style="text-align: justify;">
+<p>Desarrollar experiencias interactivas que integren elementos digitales en el entorno físico mediante realidad aumentada.</p>
+</div>
+<div class="mt-auto pt-3 text-muted">
+<p><strong>Explorar guía →</strong></p>
 </div>
 </section>
 </div>
