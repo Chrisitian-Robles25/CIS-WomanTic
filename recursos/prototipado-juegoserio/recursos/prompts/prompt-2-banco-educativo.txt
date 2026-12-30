@@ -1,24 +1,27 @@
-﻿Actúa como docente y diseñador de juegos serios. Crea el banco educativo de un videojuego 2D de carrera para jóvenes.
-TEMA: [escribe aquí tu tema; por ejemplo: cultura e idioma kichwa de Saraguro, Ecuador]
+﻿Actúa como docente y diseñador de juegos serios. Crea el banco educativo de un videojuego 2D de carrera.
+TEMA: [escribe tu tema]
+PÚBLICO: [por ejemplo: estudiantes de 12 a 15 años]
+IDIOMA: [español]
 CANTIDAD: 15 elementos
-Devuelve únicamente un arreglo JSON válido, dentro de un bloque de código y sin explicaciones, con este formato exacto:
+Devuelve únicamente un arreglo JSON válido, dentro de un bloque de código, sin explicaciones, con este formato:
 [
   {
-    "Tema": "minga",
-    "Frase": "La minga es trabajar todos juntos por el bien de la comunidad.",
-    "Pregunta": "¿Qué es una minga?",
-    "Opcion1": "Trabajo comunitario entre todos",
-    "Opcion2": "Una comida",
-    "Opcion3": "Un instrumento",
-    "Correcta": 1
+    "Tema": "nombre_corto",
+    "Frase": "Dato verdadero y breve.",
+    "Pregunta": "¿Pregunta que se responde con la frase?",
+    "Opcion1": "Respuesta A",
+    "Opcion2": "Respuesta B",
+    "Opcion3": "Respuesta C",
+    "Correcta": 2
   }
 ]
 Reglas:
-1. Usa siempre los mismos 7 campos, con el mismo nombre: Tema, Frase, Pregunta, Opcion1, Opcion2, Opcion3 y Correcta (sin tildes en los nombres).
-2. "Frase" es un dato verdadero y fácil de leer mientras se juega: máximo 80 caracteres.
-3. "Pregunta" se responde con lo que dice "Frase": máximo 60 caracteres.
-4. Cada opción tiene máximo 35 caracteres y solo una es correcta.
-5. "Correcta" es el número 1, 2 o 3, sin comillas. Varía la posición de la respuesta correcta.
-6. Usa comillas dobles rectas ("). Si necesitas comillas dentro de un texto, usa « ».
-7. Pon una coma entre un elemento y otro, pero no después del último. No agregues comentarios.
-8. No inventes datos: si no estás seguro de algo, no lo incluyas.
+1. Usa siempre los mismos 7 campos con esos nombres exactos (sin tildes en los nombres).
+2. "Frase": un dato verdadero, máximo 80 caracteres, que contenga la respuesta de la pregunta.
+3. "Pregunta": máximo 60 caracteres, y que se responda solo con lo que dice la "Frase".
+4. Cada opción: máximo 35 caracteres. Solo una es correcta; las otras son creíbles, no absurdas, y de longitud parecida.
+5. "Correcta" es el número 1, 2 o 3, sin comillas. Reparte las posiciones: 5 veces cada número.
+6. Cada "Tema" es distinto. Sin saltos de línea dentro de los textos.
+7. Comillas dobles rectas ("); si necesitas comillas dentro de un texto, usa « ».
+8. Coma entre elementos, no después del último, sin comentarios.
+9. No inventes datos: si no estás seguro, no lo incluyas.

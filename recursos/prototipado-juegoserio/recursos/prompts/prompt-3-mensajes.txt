@@ -1,22 +1,30 @@
-﻿Actúa como guionista de videojuegos. Crea los mensajes cortos que dice la protagonista de un videojuego 2D de carrera cuando choca con un obstáculo, recoge un premio o llega a la meta.
-TEMA O IDIOMA: [escribe aquí el tuyo; por ejemplo: expresiones en kichwa de Saraguro con su significado en español]
-Devuelve únicamente un objeto JSON válido, dentro de un bloque de código y sin explicaciones, con este formato exacto:
+﻿Actúa como guionista de videojuegos. Crea los mensajes cortos que dice el protagonista de un videojuego 2D de carrera.
+TEMA O IDIOMA: [por ejemplo: expresiones en kichwa con su significado en español]
+MIS ELEMENTOS:
+- Obstáculo 1: [barro]
+- Obstáculo 2: [charco de agua]
+- Obstáculo 3: [piedra]
+- Obstáculo 4: [borrego]
+- Obstáculo 5: [ave que vuela a la altura de la cabeza]
+- Recompensa 1: [maíz]
+- Perseguidor: [el Wiki]
+- Meta: [la plaza]
+Devuelve únicamente un objeto JSON válido, dentro de un bloque de código, sin explicaciones, con estas 9 claves exactas:
 {
-  "Inicio": "¡Kallpay! (¡corre!)",
-  "Charco": "¡Achachay! (¡qué frío!)",
-  "Piedra": "¡Ayayay! (¡qué dolor!)",
-  "Barro": "¡Atatay! (¡qué asco!)",
-  "Borrego": "¡Uywakuna! (animales)",
-  "Curiquingue": "¡Kurikinki! (ave andina)",
-  "Botella": "¡Chaki! (seco, sediento)",
-  "Maiz": "¡Sara! (maíz)",
-  "Cerca": "¡Kallpay, kallpay!",
-  "Meta": "¡Yupaychani! (gracias)"
+  "Inicio": "...",
+  "Obstaculo01": "...",
+  "Obstaculo02": "...",
+  "Obstaculo03": "...",
+  "Obstaculo04": "...",
+  "Obstaculo05": "...",
+  "Recompensa01": "...",
+  "PerseguidorCerca": "...",
+  "Meta": "..."
 }
-Cuándo aparece cada mensaje: Inicio = empieza la carrera; Charco = pisa agua; Piedra = choca con una piedra; Barro = pisa barro; Borrego = choca con un borrego; Curiquingue = choca con el ave; Botella = la golpea una botella; Maiz = recoge un maíz (premio); Cerca = el perseguidor está muy cerca; Meta = llega a la meta.
+Cuándo aparece cada uno: Inicio = empieza la carrera; Obstaculo01 a 05 = choca con ese obstáculo; Recompensa01 = recoge la recompensa; PerseguidorCerca = el perseguidor está muy cerca; Meta = llega a la meta.
 Reglas:
-1. Conserva los 10 nombres de la izquierda exactamente igual (Maiz va sin tilde). Cambia solo los textos de la derecha.
-2. Cada mensaje tiene máximo 25 caracteres y se relaciona con lo que ocurre en ese momento.
-3. Usa comillas dobles rectas ("). No uses comillas dobles dentro de los mensajes.
-4. Pon una coma al final de cada línea, menos en la última. No agregues comentarios.
-5. Si usas otro idioma, escribe el significado en español entre paréntesis y no inventes palabras.
+1. Conserva los 9 nombres de la izquierda exactamente iguales; cambia solo los textos de la derecha.
+2. Máximo 25 caracteres por mensaje, relacionado con lo que ocurre en ese momento.
+3. Comillas dobles rectas ("); sin comillas dobles dentro de los mensajes.
+4. Coma al final de cada línea menos la última; sin comentarios.
+5. Si usas otro idioma, pon el significado en español entre paréntesis y no inventes palabras.

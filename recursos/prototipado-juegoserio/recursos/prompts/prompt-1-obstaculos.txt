@@ -1,2 +1,11 @@
-﻿Crea una hoja de sprites (collage) con 6 elementos para un videojuego 2D de carrera ambientado en Saraguro, Ecuador. Estilo: arte vectorial 2D limpio y plano, contornos oscuros definidos, colores andinos (tierra, verde, azul agua, dorado). Sin fondo, en formato PNG. Vista lateral. Cada elemento separado, sin que se toquen, en una fila: 1) un charco de barro, 2) un charco de agua, 3) una mazorca de maíz dorada, 4) una piedra, 5) un borrego de lana blanca caminando, 6) un ave curiquingue volando con las alas abiertas.
-Animación: el borrego (5) debe tener 2 fotogramas, uno junto al otro, con las patas en posiciones distintas para simular que camina. El ave curiquingue (6) debe tener 2 fotogramas, uno con las alas arriba y otro con las alas abajo, para simular que vuela. Ambos fotogramas deben ser idénticos en tamaño, estilo y posición, y cambiar solo las patas o las alas. Los demás elementos tienen un solo fotograma. Sin texto ni marcas.
+﻿Crea una hoja de sprites (collage) con 6 elementos para un videojuego 2D de carrera.
+AMBIENTE: [por ejemplo: Saraguro, Ecuador / un parque natural contaminado]
+ESTILO: arte vectorial 2D limpio y plano, contornos oscuros definidos, colores acordes al ambiente.
+Sin fondo, en formato PNG. Vista lateral. Cada elemento separado, sin que se toquen, en una fila, en este orden:
+1) OBSTÁCULO 1: [barro] — muy plano y ancho, unas 5 veces más ancho que alto.
+2) OBSTÁCULO 2: [charco de agua] — muy plano y ancho, unas 5 veces más ancho que alto.
+3) OBSTÁCULO 3: [piedra].
+4) OBSTÁCULO 4: [borrego caminando] — 2 fotogramas, uno junto al otro, con las patas en posiciones distintas.
+5) OBSTÁCULO 5: [ave volando] — 2 fotogramas, uno con las alas arriba y otro con las alas abajo.
+6) RECOMPENSA: [mazorca de maíz dorada].
+Los dos fotogramas de cada elemento animado deben ser idénticos en tamaño, estilo y posición, y cambiar solo las patas o las alas. Los demás elementos tienen un solo fotograma. Sin texto, sin marcas y sin sombras de fondo.
