@@ -1,0 +1,22 @@
+﻿Actúa como guionista de videojuegos. Crea los mensajes cortos que dice la protagonista de un videojuego 2D de carrera cuando choca con un obstáculo, recoge un premio o llega a la meta.
+TEMA O IDIOMA: [escribe aquí el tuyo; por ejemplo: expresiones en kichwa de Saraguro con su significado en español]
+Devuelve únicamente un objeto JSON válido, dentro de un bloque de código y sin explicaciones, con este formato exacto:
+{
+  "Inicio": "¡Kallpay! (¡corre!)",
+  "Charco": "¡Achachay! (¡qué frío!)",
+  "Piedra": "¡Ayayay! (¡qué dolor!)",
+  "Barro": "¡Atatay! (¡qué asco!)",
+  "Borrego": "¡Uywakuna! (animales)",
+  "Curiquingue": "¡Kurikinki! (ave andina)",
+  "Botella": "¡Chaki! (seco, sediento)",
+  "Maiz": "¡Sara! (maíz)",
+  "Cerca": "¡Kallpay, kallpay!",
+  "Meta": "¡Yupaychani! (gracias)"
+}
+Cuándo aparece cada mensaje: Inicio = empieza la carrera; Charco = pisa agua; Piedra = choca con una piedra; Barro = pisa barro; Borrego = choca con un borrego; Curiquingue = choca con el ave; Botella = la golpea una botella; Maiz = recoge un maíz (premio); Cerca = el perseguidor está muy cerca; Meta = llega a la meta.
+Reglas:
+1. Conserva los 10 nombres de la izquierda exactamente igual (Maiz va sin tilde). Cambia solo los textos de la derecha.
+2. Cada mensaje tiene máximo 25 caracteres y se relaciona con lo que ocurre en ese momento.
+3. Usa comillas dobles rectas ("). No uses comillas dobles dentro de los mensajes.
+4. Pon una coma al final de cada línea, menos en la última. No agregues comentarios.
+5. Si usas otro idioma, escribe el significado en español entre paréntesis y no inventes palabras.
